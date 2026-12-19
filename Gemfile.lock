@@ -80,9 +80,9 @@ GEM
     bootsnap (1.18.3)
       msgpack (~> 1.2)
     builder (3.2.4)
-    committee (5.1.0)
+    committee (5.7.0)
       json_schema (~> 0.14, >= 0.14.3)
-      openapi_parser (~> 2.0)
+      openapi_parser (~> 2.8)
       rack (>= 1.5)
     concurrent-ruby (1.2.3)
     connection_pool (2.4.1)
@@ -131,13 +131,15 @@ GEM
       racc (~> 1.4)
     nokogiri (1.16.2-arm64-darwin)
       racc (~> 1.4)
-    openapi_parser (2.0.0)
+    nokogiri (1.16.2-x86_64-linux)
+      racc (~> 1.4)
+    openapi_parser (2.8.0)
     psych (5.1.2)
       stringio
     puma (6.4.2)
       nio4r (~> 2.0)
     racc (1.7.3)
-    rack (3.0.9)
+    rack (3.2.9)
     rack-session (2.0.0)
       rack (>= 3.0.0)
     rack-test (2.1.0)
@@ -199,6 +201,7 @@ GEM
     ruby2_keywords (0.0.5)
     sqlite3 (1.7.2-aarch64-linux)
     sqlite3 (1.7.2-arm64-darwin)
+    sqlite3 (1.7.2-x86_64-linux)
     stringio (3.1.0)
     thor (1.3.0)
     timeout (0.4.1)
@@ -213,10 +216,11 @@ GEM
 PLATFORMS
   aarch64-linux
   arm64-darwin-23
+  x86_64-linux
 
 DEPENDENCIES
   bootsnap
-  committee (= 5.1.0)
+  committee (= 5.7.0)
   debug
   puma (>= 5.0)
   rails (~> 7.1.3)
